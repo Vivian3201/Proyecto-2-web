@@ -1,0 +1,29 @@
+<html>
+<head>
+<link rel="stylesheet" href="../css/estilos.css">
+
+<title>
+Mi primer formulario-para e-mail
+</title>
+</head>
+<body link="white" alink="blue" vlink="red" background="../imagenes/fondoformi2.jpg">
+<body>
+    <form action="mailto:aceituno_33@hotmail.com" method="post" enctype="text/plain">
+    <ul>
+    <li>
+      <label for="name">Nombre:</label>
+      <input type="text" id="name" name="user_name" />
+    </li>
+    <li>
+      <label for="mail">Correo electrónico:</label>
+      <input type="email" id="mail" name="user_email" />
+    </li>
+    <li>
+      <label for="msg">Mensaje:</label>
+      <textarea id="msg" name="user_message"></textarea>
+    </li>
+    <input type="submit" value="enviar">
+  </ul>
+</form>
+</body>
+</html>
